@@ -1,0 +1,58 @@
+prerequisite,skill
+Python,NumPy
+Python,Pandas
+Python,Object-Oriented Programming
+Python,Data Structures & Algorithms
+Python,Flask
+Python,FastAPI
+Python,PyTest
+Python,Selenium
+NumPy,Scikit-learn
+Pandas,Scikit-learn
+Statistics,Scikit-learn
+Pandas,Data Visualization
+Excel,Data Visualization
+Excel,Business Metrics
+Statistics,Business Metrics
+Statistics,A/B Testing
+SQL,Power BI
+Excel,Power BI
+SQL,Tableau
+Pandas,Feature Engineering
+Scikit-learn,Feature Engineering
+Scikit-learn,Deep Learning
+NumPy,Deep Learning
+Deep Learning,PyTorch
+Deep Learning,TensorFlow
+Deep Learning,NLP
+Deep Learning,Computer Vision
+NLP,LLMs & Generative AI
+PyTorch,Research Paper Implementation
+Deep Learning,Research Paper Implementation
+REST APIs,Flask
+REST APIs,FastAPI
+REST APIs,API Testing
+Scikit-learn,Model Deployment
+Flask,Model Deployment
+Docker,Model Deployment
+HTML/CSS,JavaScript
+JavaScript,TypeScript
+JavaScript,React
+JavaScript,Node.js
+REST APIs,Node.js
+JavaScript,React Native
+Object-Oriented Programming,Flutter
+Linux,Docker
+Docker,Kubernetes
+Git,CI/CD
+Docker,CI/CD
+Networking,AWS
+Linux,Networking
+Networking,Cybersecurity Fundamentals
+Cybersecurity Fundamentals,OWASP Top 10
+Cybersecurity Fundamentals,Vulnerability Assessment
+Manual Testing,API Testing
+Manual Testing,Selenium
+Figma,Wireframing & Prototyping
+User Research,UI/UX Design
+Wireframing & Prototyping,UI/UX Design

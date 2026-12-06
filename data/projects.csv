@@ -1,0 +1,52 @@
+skill,project_title,project_description
+Python,CLI Expense & Study Tracker,Build a Python CLI tool that logs daily expenses or study hours to CSV/JSON and prints weekly summaries.
+SQL,E-Commerce Sales SQL Explorer,Design a normalized 4-table SQLite database for an online store and write 15 analytical queries using JOINs and window functions.
+Git,Open-Source Contribution Workflow Demo,Create a repo with feature branches pull requests merge conflict resolution and clear commit conventions.
+Data Structures & Algorithms,Mini Search Autocomplete Engine,Implement a Trie and priority queue in Python to return top-5 prefix autocomplete suggestions in under 10ms.
+Object-Oriented Programming,Library Management System,Design an OOP system with inheritance encapsulation and abstract classes for books members and borrowing rules.
+Linux,Automated Log Monitor Shell Script,Write a Bash script scheduled with cron that parses server logs alerts on error spikes and archives old logs.
+NumPy,Image Filter & Matrix Calculator,Build grayscale blur edge-detection and PCA operations from scratch using pure NumPy vectorization without loops.
+Pandas,IPL Cricket Match Analyzer,Clean a multi-season IPL CSV dataset handle missing values and compute player strike rates and venue win percentages.
+Data Visualization,Indian Startup Funding Dashboard,Create an interactive multi-chart Plotly/Seaborn report analyzing funding trends by city sector and year.
+Statistics,Mobile App Conversion Hypothesis Tester,Run t-tests chi-square tests and confidence intervals on simulated signup data to validate statistically significant changes.
+Scikit-learn,Student Placement & Salary Predictor,Train and compare Logistic Regression Random Forest and XGBoost pipelines with cross-validation on campus placement data.
+Feature Engineering,House Price Feature Pipeline,Engineer domain ratios target encoding log transforms and missing-value indicators to improve RMSE by 15%+.
+Deep Learning,Handwritten Digit & Devanagari Classifier,Build and train a multi-layer CNN from scratch with dropout and batch normalization achieving 97%+ test accuracy.
+PyTorch,Custom Image Classifier with Transfer Learning,Fine-tune ResNet18 in PyTorch using custom Dataset/DataLoader classes and learning rate scheduling.
+TensorFlow,Plant Leaf Disease Detector,Train a MobileNetV2 classifier in TensorFlow/Keras and export it as a SavedModel for lightweight inference.
+NLP,Resume & Job Description Keyword Matcher,Build an NLP pipeline using tokenization TF-IDF and cosine similarity to rank candidate resumes against job postings.
+Computer Vision,Real-Time Attendance Face Detector,Use OpenCV Haar cascades or MediaPipe to detect faces in webcam frames and log timestamped attendance.
+Model Deployment,Churn Prediction API & Streamlit App,Package a trained Scikit-learn model with FastAPI and Streamlit and serve live predictions with input validation.
+LLMs & Generative AI,PDF Notes Q&A RAG Assistant,Build a Retrieval-Augmented Generation app that chunks college PDFs embeds them and answers questions with citations.
+Research Paper Implementation,Reproduce ResNet or Attention Paper,Implement the core architecture from a classic ML paper in PyTorch and run a mini ablation study on CIFAR-10.
+Excel,Retail Store KPI & Pivot Workbook,Build an Excel workbook using XLOOKUP pivot tables conditional formatting and slicers for monthly store performance.
+Power BI,Superstore Executive Profit Dashboard,Connect Power BI to sales CSVs write DAX measures for YoY growth and create drill-through regional pages.
+Tableau,COVID-19 & Healthcare Mobility Story,Build an interactive Tableau story with map charts calculated fields and parameter filters.
+A/B Testing,Landing Page Experiment Analyzer,Simulate two checkout variants compute sample size power and p-value and write an executive launch recommendation.
+Business Metrics,SaaS Retention & Cohort Tracker,Calculate DAU/MAU churn LTV and monthly retention cohorts from raw user event logs.
+HTML/CSS,Responsive Developer Portfolio Page,Build a mobile-first dark/light mode portfolio website using CSS Grid Flexbox and semantic HTML5.
+JavaScript,Interactive Pomodoro & Kanban Board,Create a vanilla JS task board with drag-and-drop localStorage persistence and timer notifications.
+TypeScript,Type-Safe Budget & Splitwise Clone,Build a group expense splitter with strict TypeScript interfaces discriminated unions and unit tests.
+React,Internship Application Tracker SPA,Create a React app with hooks filtering status boards and local persistence to track internship applications.
+Node.js,URL Shortener & Analytics Backend,Build an Express/Node.js backend with rate limiting click tracking and MongoDB/SQLite storage.
+Flask,Personal Bookmark & Notes Web App,Build a multi-route Flask application with Jinja2 templates SQLite persistence and user authentication.
+FastAPI,Async Task Queue & Weather Cache API,Build a FastAPI service with Pydantic validation automatic Swagger docs and in-memory TTL caching.
+REST APIs,RESTful Bookstore API with Pagination,Design a versioned REST API supporting CRUD filtering pagination proper HTTP status codes and Postman docs.
+Flutter,Campus Habit & Timetable App,Build a cross-platform Flutter app with local SQLite storage custom themes and reminder notifications.
+React Native,Expense Split Mobile App,Create an Expo React Native app with tab navigation form validation and persistent local storage.
+Docker,Containerized Python Web Stack,Write a multi-stage Dockerfile and docker-compose.yml to run a FastAPI backend alongside PostgreSQL.
+Kubernetes,Zero-Downtime App Deployment on Minikube,Deploy a containerized microservice using Kubernetes Deployments Services ConfigMaps and readiness probes.
+AWS,Static Site & Serverless API on AWS,Host a frontend on S3 and connect it to an AWS Lambda + API Gateway backend with least-privilege IAM roles.
+CI/CD,Automated Lint Test & Docker Pipeline,Set up a GitHub Actions workflow that runs pytest flake8 and builds a Docker image on every push.
+Networking,Packet Sniffer & DNS Lookup Tool,Write a Python socket/scapy utility to inspect HTTP headers DNS resolution latency and open local ports.
+Cybersecurity Fundamentals,Password Strength & File Integrity Checker,Build a tool that evaluates password entropy checks leaked hashes via k-anonymity and verifies SHA-256 file integrity.
+Vulnerability Assessment,Local Web App Security Audit Report,Run Nmap and OWASP ZAP against OWASP Juice Shop in a local container and document 5 findings with fixes.
+OWASP Top 10,Vulnerable vs Patched Login Lab,Demonstrate SQL injection and XSS on a toy Flask app and write parameterized queries and CSP headers to patch them.
+Figma,Food Delivery App UI Kit & Prototype,Design an 8-screen mobile food ordering flow in Figma using Auto Layout reusable components and color tokens.
+UI/UX Design,College Portal Redesign Case Study,Redesign a cluttered university portal applying WCAG contrast hierarchy and heuristic evaluation principles.
+Wireframing & Prototyping,Interactive Fintech Onboarding Flow,Create low-fi wireframes and a clickable Figma prototype for a student UPI budgeting app.
+User Research,5-User Usability Study & Persona Deck,Conduct 5 structured user interviews synthesize affinity maps create 2 personas and list top UX fixes.
+Manual Testing,E-Commerce Checkout Test Suite,Write 25 detailed test cases boundary checks and 5 reproducible Jira-style bug reports for an online store.
+Selenium,Automated Login & Cart Regression Suite,Write Page Object Model Selenium scripts in Python to test login search and cart flows across browsers.
+PyTest,Comprehensive API & Service Test Suite,Write parameterized PyTest suites with fixtures mocking and 90%+ code coverage for a Python backend.
+API Testing,Automated Postman Collection & Newman Run,Build a 15-request Postman collection with pre-request scripts status assertions and schema validation.

@@ -1,0 +1,99 @@
+role,skill,weight
+ML Intern,Python,5
+ML Intern,Scikit-learn,5
+ML Intern,NumPy,4
+ML Intern,Pandas,4
+ML Intern,Feature Engineering,4
+ML Intern,Deep Learning,3
+ML Intern,Model Deployment,3
+ML Intern,Git,3
+ML Intern,SQL,3
+Data Analyst Intern,SQL,5
+Data Analyst Intern,Excel,5
+Data Analyst Intern,Data Visualization,5
+Data Analyst Intern,Python,4
+Data Analyst Intern,Pandas,4
+Data Analyst Intern,Power BI,4
+Data Analyst Intern,Statistics,4
+Data Analyst Intern,Tableau,3
+Data Analyst Intern,Business Metrics,3
+Python Developer Intern,Python,5
+Python Developer Intern,Object-Oriented Programming,5
+Python Developer Intern,Data Structures & Algorithms,4
+Python Developer Intern,Git,4
+Python Developer Intern,SQL,4
+Python Developer Intern,Flask,4
+Python Developer Intern,REST APIs,4
+Python Developer Intern,FastAPI,3
+Python Developer Intern,PyTest,3
+Web Development Intern,HTML/CSS,5
+Web Development Intern,JavaScript,5
+Web Development Intern,React,5
+Web Development Intern,Node.js,4
+Web Development Intern,REST APIs,4
+Web Development Intern,Git,4
+Web Development Intern,SQL,3
+Web Development Intern,TypeScript,3
+Data Science Intern,Python,5
+Data Science Intern,Statistics,5
+Data Science Intern,Pandas,5
+Data Science Intern,Scikit-learn,5
+Data Science Intern,NumPy,4
+Data Science Intern,Data Visualization,4
+Data Science Intern,SQL,4
+Data Science Intern,Feature Engineering,4
+Data Science Intern,A/B Testing,3
+AI Research Intern,Python,5
+AI Research Intern,Deep Learning,5
+AI Research Intern,PyTorch,5
+AI Research Intern,Research Paper Implementation,5
+AI Research Intern,NLP,4
+AI Research Intern,Computer Vision,4
+AI Research Intern,LLMs & Generative AI,4
+AI Research Intern,Statistics,4
+AI Research Intern,NumPy,3
+Cloud/DevOps Intern,Linux,5
+Cloud/DevOps Intern,Docker,5
+Cloud/DevOps Intern,AWS,5
+Cloud/DevOps Intern,CI/CD,4
+Cloud/DevOps Intern,Git,4
+Cloud/DevOps Intern,Kubernetes,4
+Cloud/DevOps Intern,Networking,4
+Cloud/DevOps Intern,Python,3
+Business Analyst Intern,Excel,5
+Business Analyst Intern,SQL,5
+Business Analyst Intern,Business Metrics,5
+Business Analyst Intern,Power BI,4
+Business Analyst Intern,Data Visualization,4
+Business Analyst Intern,Statistics,4
+Business Analyst Intern,Tableau,3
+Business Analyst Intern,A/B Testing,3
+Cybersecurity Intern,Networking,5
+Cybersecurity Intern,Linux,5
+Cybersecurity Intern,Cybersecurity Fundamentals,5
+Cybersecurity Intern,Vulnerability Assessment,5
+Cybersecurity Intern,OWASP Top 10,4
+Cybersecurity Intern,Python,3
+Cybersecurity Intern,Git,2
+App Development Intern,Flutter,5
+App Development Intern,React Native,4
+App Development Intern,JavaScript,4
+App Development Intern,REST APIs,4
+App Development Intern,Git,4
+App Development Intern,Object-Oriented Programming,4
+App Development Intern,UI/UX Design,3
+App Development Intern,SQL,3
+UI/UX Intern,Figma,5
+UI/UX Intern,UI/UX Design,5
+UI/UX Intern,Wireframing & Prototyping,5
+UI/UX Intern,User Research,4
+UI/UX Intern,HTML/CSS,3
+UI/UX Intern,Data Visualization,2
+QA/Testing Intern,Manual Testing,5
+QA/Testing Intern,Selenium,5
+QA/Testing Intern,API Testing,4
+QA/Testing Intern,PyTest,4
+QA/Testing Intern,Python,4
+QA/Testing Intern,SQL,3
+QA/Testing Intern,Git,3
+QA/Testing Intern,CI/CD,3

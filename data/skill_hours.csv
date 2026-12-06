@@ -1,0 +1,52 @@
+skill,estimated_hours
+Python,25
+SQL,18
+Git,8
+Data Structures & Algorithms,40
+Object-Oriented Programming,16
+Linux,15
+NumPy,10
+Pandas,14
+Data Visualization,12
+Statistics,22
+Scikit-learn,20
+Feature Engineering,14
+Deep Learning,30
+PyTorch,24
+TensorFlow,24
+NLP,22
+Computer Vision,24
+Model Deployment,16
+LLMs & Generative AI,20
+Research Paper Implementation,25
+Excel,12
+Power BI,16
+Tableau,16
+A/B Testing,10
+Business Metrics,12
+HTML/CSS,16
+JavaScript,28
+TypeScript,16
+React,26
+Node.js,22
+Flask,14
+FastAPI,14
+REST APIs,12
+Flutter,30
+React Native,26
+Docker,16
+Kubernetes,22
+AWS,24
+CI/CD,12
+Networking,18
+Cybersecurity Fundamentals,20
+Vulnerability Assessment,22
+OWASP Top 10,14
+Figma,14
+UI/UX Design,20
+Wireframing & Prototyping,14
+User Research,12
+Manual Testing,12
+Selenium,18
+PyTest,10
+API Testing,10

@@ -1,0 +1,32 @@
+PRIYA NAIR
+B.Tech Information Technology | Pune, India
+Email: priya.nair@example.com | GitHub: priya-nair-dev
+
+SUMMARY
+Third-year IT undergraduate passionate about full-stack web engineering and product analytics. Seeking a Web Development Intern or Data Analyst Intern role.
+
+SKILLS
+Languages & Web: HTML5, CSS3, JavaScript, React, TypeScript, SQL
+Analytics & Tools: Microsoft Excel, Power BI, Git, Figma
+
+PROJECTS
+Campus Placement Portal | React, HTML/CSS, JavaScript
+- Built a responsive frontend portal used by 1,200+ students to browse internship drives and filter eligibility criteria.
+- Integrated frontend views with built REST APIs for student club portal authentication and profile updates.
+- Worked on improving page load speed and fixing UI layout bugs across mobile screens.
+
+E-Commerce Sales Analysis Workbook | SQL, Excel
+- Wrote 18 SQL JOIN and aggregation queries across 85,000 order records to identify top-margin product categories.
+- Built pivot tables and interactive charts in Excel to track monthly regional revenue trends.
+- Helped with preparing weekly summary slides for the project mentor.
+
+EXPERIENCE
+Web Trainee, FinTech Club (May 2025 - Jul 2025)
+- Developed reusable JavaScript form validation components, reducing invalid signup submissions by 32%.
+- Collaborated via Git pull requests across a 4-member student engineering team.
+
+EDUCATION
+B.Tech in Information Technology, Pune Institute of Computer Technology (2023 - 2027) | CGPA: 8.7/10
+
+CERTIFICATIONS
+- Google Data Analytics Certificate (Coursera)

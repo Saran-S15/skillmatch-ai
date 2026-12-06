@@ -1,0 +1,52 @@
+skill,resource_title,resource_url,resource_type
+Python,Python for Everybody (freeCodeCamp),https://www.freecodecamp.org/learn/scientific-computing-with-python/,Course
+SQL,SQLBolt Interactive Lessons,https://sqlbolt.com/,Interactive
+Git,Learn Git Branching,https://learngitbranching.js.org/,Interactive
+Data Structures & Algorithms,NeetCode DSA Roadmap,https://neetcode.io/roadmap,Course
+Object-Oriented Programming,Real Python OOP in Python 3,https://realpython.com/python3-object-oriented-programming/,Article
+Linux,Linux Journey,https://linuxjourney.com/,Interactive
+NumPy,NumPy Official Quickstart,https://numpy.org/doc/stable/user/quickstart.html,Docs
+Pandas,Kaggle Learn Pandas,https://www.kaggle.com/learn/pandas,Course
+Data Visualization,Kaggle Data Visualization,https://www.kaggle.com/learn/data-visualization,Course
+Statistics,StatQuest Statistics Fundamentals,https://www.youtube.com/c/joshstarmer,Video
+Scikit-learn,Kaggle Intro to Machine Learning,https://www.kaggle.com/learn/intro-to-machine-learning,Course
+Feature Engineering,Kaggle Feature Engineering,https://www.kaggle.com/learn/feature-engineering,Course
+Deep Learning,DeepLearning.AI / Fast.ai Practical Deep Learning,https://course.fast.ai/,Course
+PyTorch,PyTorch Official Tutorials,https://pytorch.org/tutorials/,Docs
+TensorFlow,TensorFlow Core Tutorials,https://www.tensorflow.org/tutorials,Docs
+NLP,Hugging Face NLP Course,https://huggingface.co/learn/nlp-course,Course
+Computer Vision,PyImageSearch / OpenCV Tutorials,https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html,Docs
+Model Deployment,Made With ML MLOps Guide,https://madewithml.com/,Course
+LLMs & Generative AI,DeepLearning.AI Generative AI Short Courses,https://www.deeplearning.ai/short-courses/,Course
+Research Paper Implementation,Papers With Code Guides,https://paperswithcode.com/,Resource
+Excel,ExcelIsFun Data Analysis Playlist,https://www.youtube.com/user/ExcelIsFun,Video
+Power BI,Microsoft Learn Power BI,https://learn.microsoft.com/en-us/training/powerplatform/power-bi,Course
+Tableau,Tableau Free Training Videos,https://www.tableau.com/learn/training,Video
+A/B Testing,Udacity A/B Testing by Google,https://www.udacity.com/course/ab-testing--ud257,Course
+Business Metrics,Reforge / Amplitude Product Analytics Guide,https://amplitude.com/blog/product-analytics,Article
+HTML/CSS,MDN Learn Web Development HTML & CSS,https://developer.mozilla.org/en-US/docs/Learn,Docs
+JavaScript,JavaScript.info Modern JS Tutorial,https://javascript.info/,Tutorial
+TypeScript,TypeScript Handbook,https://www.typescriptlang.org/docs/handbook/intro.html,Docs
+React,React Official Learn Docs,https://react.dev/learn,Docs
+Node.js,The Odin Project NodeJS Path,https://www.theodinproject.com/paths/full-stack-javascript,Course
+Flask,Flask Mega-Tutorial (Miguel Grinberg),https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world,Tutorial
+FastAPI,FastAPI Official Tutorial,https://fastapi.tiangolo.com/tutorial/,Docs
+REST APIs,RESTful API Designing Guidelines,https://restfulapi.net/,Article
+Flutter,Flutter Codelabs & Docs,https://docs.flutter.dev/get-started/codelab,Docs
+React Native,React Native Official Docs,https://reactnative.dev/docs/getting-started,Docs
+Docker,Docker Getting Started Workshop,https://docs.docker.com/get-started/,Docs
+Kubernetes,Kubernetes Official Interactive Tutorials,https://kubernetes.io/docs/tutorials/,Docs
+AWS,AWS Skill Builder Cloud Practitioner,https://explore.skillbuilder.aws/,Course
+CI/CD,GitHub Actions Quickstart,https://docs.github.com/en/actions/quickstart,Docs
+Networking,Computer Networking - Kurose & Ross / Cloudflare Learning,https://www.cloudflare.com/learning/network-layer/what-is-a-computer-network/,Article
+Cybersecurity Fundamentals,TryHackMe Pre Security Path,https://tryhackme.com/path/outline/presecurity,Interactive
+Vulnerability Assessment,TryHackMe Jr Penetration Tester,https://tryhackme.com/path/outline/jrpenetrationtester,Interactive
+OWASP Top 10,OWASP Top 10 Official Guide,https://owasp.org/www-project-top-ten/,Docs
+Figma,Figma Learn Design Basics,https://help.figma.com/hc/en-us/categories/360002051613,Tutorial
+UI/UX Design,Google UX Design Foundations / Laws of UX,https://lawsofux.com/,Article
+Wireframing & Prototyping,Figma Wireframing Guide,https://www.figma.com/resource-library/what-is-wireframing/,Article
+User Research,Nielsen Norman Group UX Research Methods,https://www.nngroup.com/articles/which-ux-research-methods/,Article
+Manual Testing,Guru99 Manual Testing Tutorial,https://www.guru99.com/software-testing.html,Tutorial
+Selenium,Selenium Official Python/WebDriver Docs,https://www.selenium.dev/documentation/,Docs
+PyTest,PyTest Official Getting Started,https://docs.pytest.org/en/stable/getting-started.html,Docs
+API Testing,Postman Learning Center,https://learning.postman.com/docs/getting-started/overview/,Docs

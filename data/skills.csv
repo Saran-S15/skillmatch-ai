@@ -1,0 +1,52 @@
+skill,category,aliases,semantic_description
+Python,Programming,python|py|python3,Python programming scripting automation data processing
+SQL,Database,sql|mysql|postgresql|postgres|sqlite|tsql|plsql,SQL relational database queries joins aggregations
+Git,Tools,git|github|gitlab|version control,Git version control branching pull requests collaboration
+Data Structures & Algorithms,CS Fundamentals,dsa|data structures|algorithms|leetcode|competitive programming,Data structures algorithms trees graphs dynamic programming complexity
+Object-Oriented Programming,CS Fundamentals,oop|object oriented programming|oops|classes and objects,Object oriented programming inheritance polymorphism encapsulation design patterns
+Linux,Systems,linux|ubuntu|bash|shell scripting|unix|cli,Linux command line shell scripting bash server administration
+NumPy,Data & ML,numpy|np,NumPy numerical computing arrays matrices vectorization
+Pandas,Data & ML,pandas|pd|dataframes,Pandas data manipulation cleaning tabular dataframes
+Data Visualization,Data & ML,data visualization|matplotlib|seaborn|plotly|charts|dashboards,Data visualization charts plots visual storytelling dashboards
+Statistics,Data & ML,statistics|probability|hypothesis testing|statistical analysis|regression analysis,Probability statistics distributions hypothesis testing p-values inference
+Scikit-learn,Data & ML,scikit-learn|sklearn|scikit learn|machine learning|ml models,Supervised unsupervised machine learning classification regression clustering scikit-learn
+Feature Engineering,Data & ML,feature engineering|feature selection|data preprocessing|imputation|scaling,Feature engineering encoding scaling dimensionality reduction preprocessing
+Deep Learning,Data & ML,deep learning|neural networks|cnn|rnn|lstm|transformers,Deep neural networks backpropagation CNN RNN transformer architectures
+PyTorch,Data & ML,pytorch|torch,PyTorch deep learning tensors autograd neural network training
+TensorFlow,Data & ML,tensorflow|keras|tf,TensorFlow Keras deep learning model building training
+NLP,Data & ML,nlp|natural language processing|text mining|spacy|nltk|bert|tokenization,Natural language processing text classification embeddings sentiment NER
+Computer Vision,Data & ML,computer vision|opencv|image processing|yolo|object detection|cnn,Computer vision image classification object detection OpenCV segmentation
+Model Deployment,Data & ML,model deployment|mlops|mlflow|serving|streamlit|inference api,Deploying machine learning models to production APIs web apps MLOps
+LLMs & Generative AI,Data & ML,llm|llms|generative ai|genai|rag|langchain|openai|hugging face|prompt engineering,Large language models RAG prompt engineering fine tuning generative AI
+Research Paper Implementation,Data & ML,research paper|arxiv|reproducing papers|literature review|ablation study,Implementing ML research papers reading arXiv experiments ablation studies
+Excel,Analytics,excel|ms excel|microsoft excel|vlookup|pivot tables|spreadsheets,Microsoft Excel spreadsheets pivot tables formulas data cleaning
+Power BI,Analytics,power bi|powerbi|dax|power query,Power BI interactive dashboards DAX business intelligence reporting
+Tableau,Analytics,tableau|tableau desktop|tableau public,Tableau Desktop Tableau Public BI workbooks calculated fields LOD expressions
+A/B Testing,Analytics,a/b testing|ab testing|experimentation|split testing,A/B testing controlled experiments conversion lift statistical significance
+Business Metrics,Analytics,business metrics|kpi|kpis|cohort analysis|funnel analysis|product analytics,Business KPIs funnel analysis cohort retention product analytics
+HTML/CSS,Web,html|css|html5|css3|tailwind|bootstrap|responsive design,HTML5 CSS3 responsive web design flexbox grid styling
+JavaScript,Web,javascript|js|es6|dom manipulation,JavaScript ES6 asynchronous programming DOM browser scripting
+TypeScript,Web,typescript|ts,TypeScript static typing interfaces frontend backend JS
+React,Web,react|reactjs|react.js|next.js|nextjs|redux,React components hooks state management single page web apps
+Node.js,Web,node|nodejs|node.js|express|expressjs,Node.js Express backend server JavaScript runtime
+Flask,Backend,flask,Flask lightweight Python web framework backend routes templates
+FastAPI,Backend,fastapi,FastAPI asynchronous Python backend API Pydantic OpenAPI
+REST APIs,Backend,rest api|rest apis|restful|api development|backend api|json api|endpoints,Designing building consuming RESTful web APIs HTTP endpoints JSON
+Flutter,Mobile,flutter|dart,Flutter Dart cross-platform mobile Android iOS app development
+React Native,Mobile,react native|expo,React Native Expo cross-platform mobile application development
+Docker,Cloud/DevOps,docker|containers|dockerfile|docker-compose,Docker containerization Dockerfile images microservices orchestration
+Kubernetes,Cloud/DevOps,kubernetes|k8s|helm,Kubernetes container orchestration pods deployments scaling
+AWS,Cloud/DevOps,aws|amazon web services|ec2|s3|lambda|iam,Amazon Web Services cloud infrastructure EC2 S3 serverless
+CI/CD,Cloud/DevOps,ci/cd|cicd|github actions|jenkins|continuous integration,Continuous integration continuous deployment automated pipelines GitHub Actions
+Networking,Cybersecurity,networking|tcp/ip|dns|http|wireshark|osi model,Computer networking TCP IP DNS HTTP firewalls packet analysis
+Cybersecurity Fundamentals,Cybersecurity,cybersecurity|network security|cryptography|encryption|cia triad|siem,Information security cryptography authentication threat modeling defense
+Vulnerability Assessment,Cybersecurity,vulnerability assessment|penetration testing|pentesting|nmap|burp suite|metasploit,Security scanning penetration testing Nmap Burp Suite finding vulnerabilities
+OWASP Top 10,Cybersecurity,owasp|owasp top 10|sql injection|xss|csrf|web security,Web application security OWASP Top 10 XSS SQL injection CSRF mitigation
+Figma,Design,figma|design systems|components|auto layout,Figma interface design component libraries auto layout design systems
+UI/UX Design,Design,ui/ux|ui design|ux design|user interface|user experience|accessibility,User interface user experience design usability visual hierarchy accessibility
+Wireframing & Prototyping,Design,wireframing|prototyping|wireframes|mockups|user flows,Wireframing interactive prototypes user flows low high fidelity mockups
+User Research,Design,user research|usability testing|user interviews|personas|journey mapping,User research interviews usability testing personas customer journey maps
+Manual Testing,QA/Testing,manual testing|test cases|bug tracking|jira|qa|regression testing|sdlc,Manual software testing writing test cases bug reports Jira QA lifecycle
+Selenium,QA/Testing,selenium|webdriver|browser automation|playwright|cypress,Automated UI browser testing Selenium WebDriver scripts
+PyTest,QA/Testing,pytest|unittest|unit testing|tdd|automated testing,Python automated unit integration testing fixtures PyTest
+API Testing,QA/Testing,api testing|postman|insomnia|swagger|rest assured,API functional testing Postman request validation status codes
