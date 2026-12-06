@@ -2,7 +2,7 @@
 
 **Resume-to-Internship Matcher with Skill Gap Detection and Learning Roadmap**
 
-SkillMatch AI is an end-to-end NLP and career-readiness web application built with **Python**, **Streamlit** (Apple-inspired frosted-glass Bento UI), **Sentence-Transformers (`all-MiniLM-L6-v2`)**, **scikit-learn**, **pdfplumber**, **NetworkX**, **Plotly**, and **SQLite**. It helps students evaluate how well their resume fits 12 popular tech internship roles in India, distinguishes whether skills are genuinely proven in projects or merely claimed in a skills list, simulates "What-If" learning gains, and generates a prerequisite-ordered study roadmap with an estimated internship-ready date.
+SkillMatch AI is an end-to-end NLP and career-readiness web application built with **Python**, **Streamlit**, **Sentence-Transformers (`all-MiniLM-L6-v2`)**, **scikit-learn**, **pdfplumber**, **NetworkX**, **Plotly**, and **SQLite**. It helps students evaluate how well their resume fits 12 popular tech internship roles in India, distinguishes whether skills are genuinely proven in projects or merely claimed in a skills list, simulates "What-If" learning gains, and generates a prerequisite-ordered study roadmap with an estimated internship-ready date.
 
 ---
 
